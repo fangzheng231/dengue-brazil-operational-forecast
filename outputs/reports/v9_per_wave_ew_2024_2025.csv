@@ -1,0 +1,10 @@
+City,Type,Wave_Start,Wave_End,First_Alarm_M2,Lead_Days,Status
+130260,Left-censored,2024-01-01,2024-01-19,2024-01-01,0,Same-day
+310620,Incident,2024-01-07,2024-05-17,2024-01-11,-4,In-wave lag
+330455,Left-censored,2024-01-01,2024-05-23,2024-01-01,0,Same-day
+330455,Incident,2024-05-25,2024-06-09,2024-05-04,21,Pre-wave
+355030,Left-censored,2024-01-01,2024-08-05,2024-01-01,0,Same-day
+355030,Incident,2024-12-29,2025-06-12,2025-01-07,-9,In-wave lag
+520870,Incident,2024-01-14,2024-06-16,2024-01-20,-6,In-wave lag
+520870,Incident,2025-01-07,2025-06-06,2025-01-18,-11,In-wave lag
+530010,Left-censored,2024-01-01,2024-06-07,2024-01-01,0,Same-day

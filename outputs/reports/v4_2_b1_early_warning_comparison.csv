@@ -1,0 +1,5 @@
+Alert_Strategy,Sensitivity(%),Precision(%),FAR(%),AUPRC,Missed_Waves,Median_Lead(d),Mean_Lead(d)
+B1 Point (Nowcast-Adj Persist),84.48,77.98,3.26,0.924,0 / 11,0.0,0.3
+B1-U7 Upper Bound (35d NB-MoM),99.28,52.91,12.09,0.936,0 / 11,13.0,10.9
+M2 Point (Tier 2 Surge),90.09,79.27,3.22,0.911,1 / 11,5.0,5.7
+E3-NB Upper Bound (Tier 1 Prep),99.14,64.13,7.59,0.918,0 / 11,12.0,10.0

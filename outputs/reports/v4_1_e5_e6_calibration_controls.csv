@@ -1,0 +1,5 @@
+Experiment,All_Cov(%),Ramp_Cov(%),Peak_Cov(%),Mean_Width,Median_Width,Winkler_95
+E5-Pois: E5 + Local Rolling Pois (35d),85.3,59.85,65.41,253.21,119.48,791.0
+E5-NB-Global: E5 + Source-City NB (True Zero-Shot),91.96,78.35,89.58,335.76,105.69,459.92
+E5-NB-Local: E5 + Online Local NB (35d),90.04,84.91,93.63,416.93,127.08,554.47
+E6-NB: E6 (1yr Few-Shot) + Local NB (35d),90.21,91.24,89.58,376.8,128.89,502.86

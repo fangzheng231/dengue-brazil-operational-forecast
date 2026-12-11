@@ -1,0 +1,7 @@
+Model (DT_DIGITA Replay),Micro-WAPE,Peak WAPE,U7 All Cov,U7 Peak Cov,U7 Winkler-95
+M1: Naive Deploy (DT_DIGITA),92.75%,93.83%,86.17%,60.94%,20933.6
+Raw Persistence (DT_DIGITA),87.14%,87.58%,91.52%,91.88%,5410.9
+B1: Nowcast Persist (DT_DIGITA),54.09%,54.67%,90.21%,92.56%,4962.4
+M3: Plug-in Nowcast (DT_DIGITA),65.81%,67.48%,88.33%,75.04%,11972.0
+M2: Delay-Aware XGB (DT_DIGITA),66.87%,68.25%,88.43%,75.13%,11961.7
+M4: Hybrid Nowcast+XGB (DT_DIGITA),63.44%,65.09%,87.53%,73.68%,12033.4

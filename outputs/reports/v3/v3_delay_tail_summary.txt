@@ -1,0 +1,45 @@
+V3 STEP 01: REPORTING DELAY TAIL AUDIT
+
+Original records: 1635729
+Valid records: 1635729
+Missing dates: 0
+Negative delays: 0
+Panel mismatched city-days: 0
+Last observed notification: 2023-12-30 00:00:00
+
+DELAY QUANTILES
+                group       n  p50  p90  p95  p99  p999  max_delay
+        All_2010_2023 1635729    3   10   20   73   174        359
+Development_2010_2021 1399299    3   10   19   64   174        359
+       Test_2022_2023  236430    3   12   26  117   174        338
+     Exclude_last_90d 1617656    3   10   20   73   174        359
+    Exclude_last_180d 1606143    3   10   20   74   174        359
+    Exclude_last_365d 1534440    3   10   20   75   174        359
+
+TAIL PROBABILITIES
+                group  tail_gt_28d_pct  tail_gt_35d_pct  tail_gt_42d_pct  tail_gt_60d_pct  tail_gt_90d_pct
+        All_2010_2023         3.472274         2.508790         2.005222         1.333717         0.684465
+Development_2010_2021         3.267207         2.307513         1.791326         1.110913         0.528908
+       Test_2022_2023         4.685954         3.700038         3.271158         2.652371         1.605126
+     Exclude_last_90d         3.504268         2.533913         2.026574         1.348062         0.692113
+    Exclude_last_180d         3.519985         2.546286         2.037241         1.355857         0.695953
+    Exclude_last_365d         3.591343         2.605771         2.087211         1.387021         0.709510
+
+MATURITY CANDIDATES
+ reporting_maturity_days  forecast_horizon_days  calibration_embargo_days  pooled_completeness_pct  worst_city_completeness_pct     worst_city  remaining_tail_pct
+                      28                      7                        35                96.732793                    88.478201         Recife            3.267207
+                      35                      7                        42                97.692487                    91.260551         Recife            2.307513
+                      42                      7                        49                98.208674                    92.921007         Recife            1.791326
+                      49                      7                        56                98.535124                    94.229883         Recife            1.464876
+                      60                      7                        67                98.889087                    95.671754         Recife            1.110913
+                      90                      7                        97                99.471092                    98.028785         Recife            0.528908
+                     180                      7                       187                99.919031                    99.771935 Rio de Janeiro            0.080969
+                     365                      7                       372               100.000000                   100.000000 Belo Horizonte            0.000000
+
+LIMITATIONS
+Completeness is conditional on retained observed cases.
+The last notification is not a verified extraction date.
+Excluding recent onsets is a sensitivity analysis,
+not a formal correction for right truncation.
+Final classification availability cannot be established
+from notification dates alone.

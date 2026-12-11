@@ -1,0 +1,5 @@
+Scenario,M1_WAPE(%),M3_WAPE(%),M2_WAPE(%),M4_WAPE(%),E3NB_AllCov(%),E3NB_PeakCov(%)
+Baseline (1.0x Real DT_NOTIFIC),67.69,31.94,24.02,24.71,90.82,93.05
+Stress A (+3d Digitization Backlog),81.42,59.93,48.08,41.74,89.3,81.48
+Stress B (1.5x Delay Inflation),73.13,33.88,30.53,29.36,89.44,81.62
+Stress C (2.0x Severe Backlog),76.84,35.05,39.73,32.7,89.57,83.94

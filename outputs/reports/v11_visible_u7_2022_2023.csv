@@ -1,0 +1,5 @@
+Model,All_Cov,Peak_Cov,Mean_Width,Winkler_95
+M2 + Visible-U3 (Poisson),85.55%,72.77%,242.8,719.5
+M2 + Visible-U7 (NB-Conf),90.78%,92.22%,308.0,419.3
+NB-GLM + Visible-U7,91.34%,95.24%,348.6,446.6
+B1 + Visible-U7,90.20%,96.83%,463.9,575.8

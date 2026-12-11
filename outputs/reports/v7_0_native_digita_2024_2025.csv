@@ -1,0 +1,6 @@
+Model,Micro-WAPE,Peak WAPE,Visible-U7 All,Visible-U7 Peak,Visible-U7 Winkler-95
+B1: Nowcast Persist (DT_DIGITA),54.09%,54.67%,87.62%,92.14%,4893.3
+NB-GLM: Native DT_DIGITA (2010–21),61.62%,60.98%,90.14%,92.74%,4724.5
+M2: Native DT_DIGITA XGB (2010–21),67.92%,68.58%,81.32%,66.67%,16344.2
+M4: Native DT_DIGITA Hybrid (2010–21),64.70%,65.07%,82.49%,69.74%,14091.4
+M2: Native DT_DIGITA Refit (2010–23),62.69%,63.66%,82.96%,69.23%,13838.0

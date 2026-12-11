@@ -1,0 +1,13 @@
+Protocol,Strategy,Tau,FAR,Sensitivity,Precision,Missed,"Lead Med (IQR, d)"
+Nominal (Tau=1.0),B1 Point (Nowcast Persist),1.000,1.32%,94.70%,94.78%,0/8,-3.0 (-5.5–-2.0)
+Nominal (Tau=1.0),B1-U7 Upper,1.000,8.44%,98.80%,74.77%,0/8,0.0 (-2.2–0.0)
+Nominal (Tau=1.0),M2 Point (Frozen 2010–21),1.000,0.91%,92.91%,96.28%,0/8,-2.0 (-6.8–0.0)
+Nominal (Tau=1.0),E3-NB Upper (M2 + U7),1.000,7.90%,98.72%,75.99%,0/8,0.0 (0.0–3.8)
+Nominal (Tau=1.0),NB-GAM Point (Frozen),1.000,1.28%,91.54%,94.78%,0/8,-0.5 (-2.2–0.5)
+Nominal (Tau=1.0),NB-GAM + U7 Upper,1.000,7.44%,96.92%,76.73%,0/8,0.0 (-1.2–3.2)
+2022–23 Frozen 5%-FAR,B1 Point (Nowcast Persist),0.831,2.51%,97.35%,90.76%,0/8,-2.5 (-3.5–-0.8)
+2022–23 Frozen 5%-FAR,B1-U7 Upper,1.387,3.89%,95.38%,86.11%,0/8,-2.5 (-4.8–-1.5)
+2022–23 Frozen 5%-FAR,M2 Point (Frozen 2010–21),0.783,2.92%,97.78%,89.44%,0/8,0.0 (0.0–3.5)
+2022–23 Frozen 5%-FAR,E3-NB Upper (M2 + U7),1.233,4.35%,97.78%,85.06%,0/8,0.0 (0.0–2.0)
+2022–23 Frozen 5%-FAR,NB-GAM Point (Frozen),0.858,2.19%,93.42%,91.54%,0/8,-0.5 (-2.2–1.2)
+2022–23 Frozen 5%-FAR,NB-GAM + U7 Upper,1.350,4.13%,94.87%,85.32%,0/8,0.0 (-2.2–0.5)

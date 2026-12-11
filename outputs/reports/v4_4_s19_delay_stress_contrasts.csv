@@ -1,0 +1,9 @@
+Scenario,Contrast,Delta_WAPE(pp),95%_CI,p_raw,p_holm
+Baseline (1.0x Real DT_NOTIFIC),M4 - M2,0.68,-0.37 to +1.82,0.2308,0.2698
+Baseline (1.0x Real DT_NOTIFIC),M3 - M2,7.91,+5.69 to +11.07,0.001,0.008
+Stress A (+3d Digitization Backlog),M4 - M2,-6.35,-9.35 to -3.94,0.001,0.008
+Stress A (+3d Digitization Backlog),M3 - M2,11.85,+8.16 to +14.85,0.001,0.008
+Stress B (1.5x Delay Inflation),M4 - M2,-1.17,-2.54 to +0.35,0.1349,0.2698
+Stress B (1.5x Delay Inflation),M3 - M2,3.35,-0.28 to +7.91,0.0769,0.2356
+Stress C (2.0x Severe Backlog),M4 - M2,-7.02,-8.72 to -5.48,0.001,0.008
+Stress C (2.0x Severe Backlog),M3 - M2,-4.68,-8.61 to +0.24,0.0589,0.2356
