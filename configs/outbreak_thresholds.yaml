@@ -1,0 +1,9 @@
+outbreak_early_warning:
+  indicator: 'I_{i,t} = 1(Y_{i,t} > 7 * Q90_i)'
+  wave_merge_gap_days: 7
+  frozen_5pct_far_tau: {B1: 0.831, NB_GLM: 0.858, M2: 0.840, E3_NB: 1.260}
+  incident_wave_lead_2024_2025:
+    B1: {warned: '1/4', median_lead: -4.0}
+    NB_GLM: {warned: '2/4', median_lead: -0.5}
+    M2: {warned: '2/4', median_lead: 4.0}
+    E3_NB: {warned: '3/4', median_lead: 5.0}

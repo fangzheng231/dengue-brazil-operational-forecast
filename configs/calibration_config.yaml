@@ -1,0 +1,8 @@
+conformal_calibration:
+  forecast_horizon_days: 7
+  label_maturity_embargo_days: 35
+  rolling_calibration_window_days: 90
+  nominal_coverage: 0.95
+  overdispersion_upper_clip: 2.0
+  numerical_stabilizer_delta: 1.0e-6
+  smoothing_eps: 10

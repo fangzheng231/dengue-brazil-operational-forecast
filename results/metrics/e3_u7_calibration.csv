@@ -1,0 +1,8 @@
+Experiment,All_Cov(%),Ramp_Cov(%),Peak_Cov(%),Mean_Width,Median_Width,Winkler_95
+E0: M0 (Settled) + U0 (Split Pois),92.31,89.54,70.19,139.67,98.88,417.86
+M0 (Settled) + U3 (Pois 35d),89.63,78.83,75.25,172.26,88.68,424.53
+M0 (Settled) + U7 (NB-MoM 35d),92.67,97.08,95.51,258.5,94.59,320.54
+E3: M2 (Delay-Aware) + U3 (Pois 35d),85.65,62.29,74.1,240.77,104.23,811.18
+E3-NB: M2 (Delay-Aware) + U7 (NB-MoM 35d),90.54,88.81,92.19,342.86,108.18,492.31
+E4: M4 (Nowcast+Delay) + U3 (Pois 35d),85.96,63.75,72.5,242.74,107.47,789.01
+E4-NB: M4 (Nowcast+Delay) + U7 (NB-MoM 35d),91.34,90.75,91.61,349.55,109.21,475.1

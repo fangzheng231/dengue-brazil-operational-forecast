@@ -1,0 +1,9 @@
+cities:
+  - {muni6: '130260', name: 'Manaus', koppen: 'Af', q75: 6.43, q90: 23.14}
+  - {muni6: '230440', name: 'Fortaleza', koppen: 'As', q75: 38.14, q90: 101.30}
+  - {muni6: '261160', name: 'Recife', koppen: 'Am', q75: 15.43, q90: 53.87}
+  - {muni6: '310620', name: 'Belo Horizonte', koppen: 'Cwa', q75: 17.00, q90: 286.31}
+  - {muni6: '330455', name: 'Rio de Janeiro', koppen: 'Aw', q75: 22.29, q90: 90.17}
+  - {muni6: '355030', name: 'Sao Paulo', koppen: 'Cfa', q75: 15.86, q90: 85.43}
+  - {muni6: '520870', name: 'Goiania', koppen: 'Aw', q75: 48.96, q90: 94.30}
+  - {muni6: '530010', name: 'Brasilia', koppen: 'Aw', q75: 30.54, q90: 96.46}

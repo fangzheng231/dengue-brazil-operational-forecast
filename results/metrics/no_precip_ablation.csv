@@ -1,0 +1,4 @@
+Model,All_8Cities(%),Recife_Fortaleza(%)
+W0 (No Weather),14.31,17.49
+W1 (Full Weather),14.23,17.36
+W1-NoPrecip (Temp+RH),14.23,17.37

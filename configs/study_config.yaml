@@ -1,0 +1,15 @@
+study:
+  random_seed: 42
+  forecast_horizon_days: 7
+  evaluated_origins_total: 46416
+  holdout_city_days: 5784
+  temporal_val_city_days: 5792
+  cohort_attrition:
+    raw_sinan_records: 3608654
+    confirmed_status: 3602376
+    eight_target_cities: 3508893
+    valid_dates: 3508166
+    exact_deduplicated: 3413882
+    final_analytical_cases: 2965270
+    cases_2010_2023: 1635729
+    cases_2024_2025: 1329541
