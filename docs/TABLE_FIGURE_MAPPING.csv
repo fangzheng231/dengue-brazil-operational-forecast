@@ -1,0 +1,12 @@
+item,script,input_data,output_file,protocol_notes
+Table 1,table1_baseline.py,clean_confirmed_events_2010_2025.parquet,results/metrics/table1_baseline.csv,2010-2023 cohort & delay baseline
+Table 2,step1_nowcasting_m0_m4.py,features_v2_nowcast.parquet,results/predictions/predictions_2022_2023_notification.csv,"2022-2023 point accuracy (n=5,784)"
+Table 3,step6_e5_e6_realtime_loco.py,features_v2_nowcast.parquet,results/metrics/e5_e6_realtime_loco_city.csv,Real-time LOCO transfer (E5 vs E6)
+Table 4,visible_u7_2022_2023.py,predictions_2022_2023_notification.csv,results/metrics/visible_u7_2022_2023.csv,95% conformal Visible-U7 vs U3
+Table 5,step1_e3_u7_early_warning.py,predictions_2022_2023_notification.csv,results/metrics/outbreak_early_warning.csv,2022-2023 early warning (11 waves)
+Table S9,visible_u7_2022_2023.py,predictions_2022_2023_notification.csv,results/metrics/visible_u7_2022_2023.csv,Strict OOS warm-start Visible-U7
+Table S10,03_merge_outbreak_waves.py,unmerged_per_wave_ew_2024_2025_gap0.csv,results/metrics/frozen_per_wave_ew_2024_2025.csv,2024-2025 8-wave warning (<7d merge)
+Table S25,ext_val_point_2024_2025.py,predictions_2024_2025_notification.csv,results/metrics/ext_val_point_2024_2025.csv,"2024-2025 external validation (n=5,792)"
+Table S29,02_harmonize_and_deduplicate_sinan.py,sinan_8cities_2010..2025.parquet,results/metrics/cohort_flow.csv,"2010-2025 attrition (3,608,654 -> 2,965,270)"
+Table S34,docs/METHODS_AND_MAPPING.md,Supplementary_Material.docx,Supplementary_Material.docx,TRIPOD+AI checklist (final S34)
+Tables S35-S40,native_digita_2024_2025.py,clean_confirmed_events_2010_2025.parquet,results/metrics/native_digita_2024_2025.csv,DT_DIGITA entry-delay audits

@@ -1,16 +1,26 @@
 # Reporting Delays and Dengue Forecasting in Brazil
 
-Analytical code, configurations, summary metrics, and reproducibility documentation for:
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/badge/Release-v1.0--submission-green.svg)](https://github.com/fangzheng231/dengue-brazil-operational-forecast/releases)
 
+Analytical code, configurations, city-day predictions, summary metrics, and reproducibility audits for:
 > **Impact of reporting delays on short-term dengue forecasting and outbreak early warning in eight Brazilian cities**
 
-## Key Study Parameters
-- **Cohort**: `2,965,270` confirmed cases across 8 Brazilian cities (`2010–2025`; `46,416` evaluated city-days)
-- **Splits**: Development/CV (`2010–2021`), Locked Holdout (`2022–2023`, `n = 5,784`), Independent Temporal Validation (`2024–2025`, `n = 5,792`)
-- **Models**: `M0–M4` (XGBoost), `B1` (Nowcast Persistence), `NB-GLM`, `NB-GAM`, `E5/E6` (LOCO-CV)
-- **Calibration & Warning**: `Visible-U7` (7d horizon, 35d embargo, 90d window, `clip = 2.0`), frozen `5%-FAR` thresholds
+## 1. Environment & Installation (Python 3.10+)
+```bash
+python -m venv .venv
+source .venv/bin/activate  # Windows PowerShell: .venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
 
-## Verification
+## 2. End-to-End Execution Order
+1. **SINAN Acquisition & Two-Stage Deduplication (2010-2025)**: `scripts/01_download_sinan_2010_2025.py` -> `scripts/02_harmonize_and_deduplicate_sinan.py` (`results/metrics/cohort_flow.csv`, `n = 2,965,270` cases; individual microdata excluded per `data/README.md`).
+2. **Population, ERA5 Weather (`~/.cdsapirc`) & Features**: `scripts/step5_fetch_population.py`, `scripts/step6_fetch_weather_and_merge.py`, `scripts/step6b_fetch_precip_era5.py`, `scripts/step7_build_features_and_phases.py`.
+3. **Forecasting & Spatial Transfer**: `scripts/step8_main_modeling.py`, `scripts/step1_nowcasting_m0_m4.py`, `scripts/step6_e5_e6_realtime_loco.py`.
+4. **Conformal Calibration & Outbreak Early Warning**: `scripts/step1_e3_u7_early_warning.py`, `scripts/03_merge_outbreak_waves.py` (merges inter-wave gaps `< 7` days to produce the primary 8-wave 2024-2025 table; unmerged 9-wave sensitivity is archived in `results/sensitivity/`).
+5. **Table/Figure Mapping**: See `docs/TABLE_FIGURE_MAPPING.csv` for exact mapping to Tables 1-5, Figures 1-7, and Supplementary Tables S1-S40 (`S34` = TRIPOD+AI; `S35-S40` = `DT_DIGITA` audits).
+
+## 3. Automated Data-Driven Verification
 ```bash
 python tests/test_reproducibility_consistency.py
 ```

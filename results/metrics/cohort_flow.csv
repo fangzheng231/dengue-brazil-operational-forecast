@@ -1,0 +1,7 @@
+step,records,excluded,period_2010_2023,period_2024_2025
+1_raw_sinan_extract,3608654,0,,
+2_confirmed_status,3602376,6278,,
+3_eight_target_cities,3508893,93483,,
+4_valid_dates,3508166,727,,
+5a_exact_deduplication,3413882,94284,,
+5b_episode_deduplication,2965270,448612,1635729,1329541
