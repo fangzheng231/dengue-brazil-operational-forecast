@@ -17,7 +17,7 @@ Table S9,upgrade_to_final.py,predictions_2022_2023_notification.csv,results/metr
 Table S10,03_merge_outbreak_waves.py,unmerged_per_wave_ew_2024_2025_gap0.csv,results/metrics/frozen_per_wave_ew_2024_2025.csv,2024-2025 8-wave early warning (<7d merge)
 Tables S11-S20,audit_and_baselines.py,predictions_2022_2023_notification.csv,results/metrics/realtime_baselines.csv,"Persistence baselines, thresholds & stress tests"
 Tables S21-S24,step2_week2_weather_ablation.py,features_v2_nowcast.parquet,results/metrics/week2_weather_ablation.csv,"Weather ablation, DLNM & SHAP"
-Tables S25-S28,upgrade_to_final.py,predictions_2024_2025_notification.csv,results/metrics/ext_val_point_2024_2025.csv,"2024-2025 validation, calibration & city WAPE"
+Tables S25-S28,04_build_2024_2025_external_features.py,predictions_2024_2025_notification.csv,results/metrics/ext_val_point_2024_2025.csv,"2024-2025 validation, calibration & city WAPE"
 Table S29,02_harmonize_and_deduplicate_sinan.py,sinan_8cities_2010..2025.parquet,results/metrics/cohort_flow.csv,"2010-2025 SINAN funnel (3,608,654 -> 2,965,270)"
 Tables S30-S33,step01b_annual_boundary_audit.py,clean_confirmed_events_2010_2025.parquet,results/metrics/annual_truncation_sensitivity.csv,Annual file boundary & lab-only sensitivity
 Table S34,step9b_append_tripod_ai_en.py,docs/METHODS_AND_MAPPING.md,docs/METHODS_AND_MAPPING.md,TRIPOD+AI reporting checklist

@@ -3,7 +3,7 @@ from pathlib import Path
 import pandas as pd
 
 TARGET_MUNI6 = ["130260", "230440", "261160", "310620", "330455", "355030", "520870", "530010"]
-CODES_2010_2013 = {"1", "2", "3", "4", "10", "11", "12"}
+CODES_2010_2023 = {"1", "2", "3", "4", "10", "11", "12"}
 CODES_2014_2025 = {"10", "11", "12"}
 
 def _filter_period(files: list[Path], yr_lo: int, yr_hi: int, codes: set[str]):
@@ -32,11 +32,12 @@ def build_cohort_and_daily_panel(
     out_daily: Path = Path("data/interim/daily_cases_8cities_2010_2025.parquet"),
     out_flow: Path = Path("results/metrics/cohort_flow.csv"),
 ) -> pd.DataFrame:
-    files = sorted(f for d in raw_dirs if d.exists() for f in d.glob("sinan_8cities_*.parquet"))
+    by_name = {f.name: f for d in reversed(raw_dirs) if d.exists() for f in d.glob("sinan_8cities_*.parquet")}
+    files = [by_name[k] for k in sorted(by_name)]
     assert len(files) == 16, f"Expected 16 annual files (2010-2025), found {len(files)}"
     f10 = [f for f in files if int(f.stem.split("_")[-1]) <= 2023]
     f24 = [f for f in files if int(f.stem.split("_")[-1]) >= 2024]
-    df10, s10 = _filter_period(f10, 2010, 2023, CODES_2010_2013)
+    df10, s10 = _filter_period(f10, 2010, 2023, CODES_2010_2023)
     df24, s24 = _filter_period(f24, 2024, 2025, CODES_2014_2025)
     df = pd.concat([df10, df24], ignore_index=True)
     tot = [a + b for a, b in zip(s10, s24)]
@@ -63,4 +64,4 @@ def build_cohort_and_daily_panel(
     return flow
 
 if __name__ == "__main__":
-    print(build_cohort_and_daily_panel([Path("data/raw/sinan_yearly"), Path("data/raw/sinan_ext_2024_2025")]))
+    print(build_cohort_and_daily_panel([Path("data/raw/sinan_2010_2025"), Path("data/raw/sinan_yearly"), Path("data/raw/sinan_ext_2024_2025")]))
