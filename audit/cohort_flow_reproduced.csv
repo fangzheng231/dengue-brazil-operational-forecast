@@ -1,6 +1,6 @@
-step,records,excluded,period_2010_2023,period_2024_2025
-1_eight_city_raw_extract,3608654,0,2188237,1420417
-2_target_muni6_verified,3608654,0,2188237,1420417
-3_confirmed_classi_fin,2967093,641561,1635882,1331211
-4_valid_onset_window,2965415,1678,1635874,1329541
-5_valid_nonnegative_notif_lag,2965270,145,1635729,1329541
+step,dev_2010_2023,val_2024_2025,total_2010_2025,excluded,raw_files_verified,notes
+1_eight_city_raw_extract,2188237,1420417,3608654,0,16,All records across 16 annual SINAN municipal extract files (2010-2025)
+2_ibge_8city_filter,2188237,1420417,3608654,0,16,Verified 8-city 6-digit IBGE municipality residence code
+3_classi_fin_confirmed,1635882,1331211,2967093,641561,16,"Confirmed dengue classifications (CLASSI_FIN in {1,2,3,4,10,11,12})"
+4_valid_onset_window,1635874,1329541,2965415,1678,16,Valid symptom onset date within period bounds (removes corrupted dates e.g. 2106-04-28)
+5_valid_nonnegative_notif_lag,1635729,1329541,2965270,145,16,Valid notification date with DT_NOTIFIC >= DT_SIN_PRI; no demographic-key deduplication applied

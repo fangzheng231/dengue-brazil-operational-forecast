@@ -1,15 +1,19 @@
-ew_source,Alert_Strategy,Sensitivity(%),Precision(%),FAR(%),AUPRC,Missed_Waves,Median_Lead(d),Mean_Lead(d),City,Type,Wave_Start_Origin,Wave_End_Origin,Avail_Lookback_d,First_Alarm_M2,Lead_Days,Detection
-2022_2023_ew,M0 Point (Ideal Settled),89.08,89.86,1.38,0.97,0/11,0.0,3.1,,,,,,,,
-2022_2023_ew,M1 Point (Naive Deploy),0.29,33.33,0.08,0.826,9/11,6.0,6.0,,,,,,,,
-2022_2023_ew,M3 Point (Bayes Nowcast),77.73,73.31,3.87,0.85,0/11,5.0,4.0,,,,,,,,
-2022_2023_ew,M2 Point (Delay-Aware),90.09,79.27,3.22,0.911,1/11,5.0,5.7,,,,,,,,
-2022_2023_ew,E3 Upper Bound (M2 + U3 35d),97.56,63.52,7.67,0.886,0/11,10.0,6.8,,,,,,,,
-2022_2023_ew,E3-NB Upper Bound (M2 + U7 35d),99.14,64.13,7.59,0.918,0/11,12.0,10.0,,,,,,,,
-2024_2025_merged_8waves,,,,,,,,,130260.0,Left-censored,2024-01-01,2024-01-19,0.0,2024-01-01,0.0,Same-day
-2024_2025_merged_8waves,,,,,,,,,310620.0,Incident,2024-01-07,2024-05-17,6.0,2024-01-07,0.0,Same-day
-2024_2025_merged_8waves,,,,,,,,,330455.0,Left-censored,2024-01-01,2024-06-09,0.0,2024-01-01,0.0,Same-day
-2024_2025_merged_8waves,,,,,,,,,355030.0,Left-censored,2024-01-01,2024-08-05,0.0,2024-01-01,0.0,Same-day
-2024_2025_merged_8waves,,,,,,,,,355030.0,Incident,2024-12-29,2025-06-12,21.0,2025-01-06,-8.0,In-wave
-2024_2025_merged_8waves,,,,,,,,,520870.0,Incident,2024-01-14,2024-06-16,13.0,2024-01-06,8.0,Pre-wave
-2024_2025_merged_8waves,,,,,,,,,520870.0,Incident,2025-01-07,2025-06-06,21.0,2024-12-30,8.0,Pre-wave
-2024_2025_merged_8waves,,,,,,,,,530010.0,Left-censored,2024-01-01,2024-06-07,0.0,2024-01-01,0.0,Same-day
+ew_source,Alert_Strategy,Sensitivity(%),Precision(%),FAR(%),AUPRC,Missed_Waves,Median_Lead(d),Mean_Lead(d),City,Type,Wave_Start_Origin,Wave_End_Origin,Avail_Lookback_d,First_Alarm_M2,Lead_Days,Detection,Model,Tau_5pct,Incident_PreWave,Median_Lead_d,Wave_Leads_d,Daily_FAR_pct,Daily_Sens_pct,Daily_Prec_pct
+2022_2023_ew,M0 Point (Ideal Settled),89.08,89.86,1.38,0.97,0/11,0.0,3.1,,,,,,,,,,,,,,,,
+2022_2023_ew,M1 Point (Naive Deploy),0.29,33.33,0.08,0.826,9/11,6.0,6.0,,,,,,,,,,,,,,,,
+2022_2023_ew,M3 Point (Bayes Nowcast),77.73,73.31,3.87,0.85,0/11,5.0,4.0,,,,,,,,,,,,,,,,
+2022_2023_ew,M2 Point (Delay-Aware),90.09,79.27,3.22,0.911,1/11,5.0,5.7,,,,,,,,,,,,,,,,
+2022_2023_ew,E3 Upper Bound (M2 + U3 35d),97.56,63.52,7.67,0.886,0/11,10.0,6.8,,,,,,,,,,,,,,,,
+2022_2023_ew,E3-NB Upper Bound (M2 + U7 35d),99.14,64.13,7.59,0.918,0/11,12.0,10.0,,,,,,,,,,,,,,,,
+2024_2025_merged_8waves,,,,,,,,,130260.0,Left-censored,2024-01-01,2024-01-19,0.0,2024-01-01,0.0,Same-day,,,,,,,,
+2024_2025_merged_8waves,,,,,,,,,310620.0,Incident,2024-01-07,2024-05-17,6.0,2024-01-07,0.0,Same-day,,,,,,,,
+2024_2025_merged_8waves,,,,,,,,,330455.0,Left-censored,2024-01-01,2024-06-09,0.0,2024-01-01,0.0,Same-day,,,,,,,,
+2024_2025_merged_8waves,,,,,,,,,355030.0,Left-censored,2024-01-01,2024-08-05,0.0,2024-01-01,0.0,Same-day,,,,,,,,
+2024_2025_merged_8waves,,,,,,,,,355030.0,Incident,2024-12-29,2025-06-12,21.0,2025-01-06,-8.0,In-wave,,,,,,,,
+2024_2025_merged_8waves,,,,,,,,,520870.0,Incident,2024-01-14,2024-06-16,13.0,2024-01-06,8.0,Pre-wave,,,,,,,,
+2024_2025_merged_8waves,,,,,,,,,520870.0,Incident,2025-01-07,2025-06-06,21.0,2024-12-30,8.0,Pre-wave,,,,,,,,
+2024_2025_merged_8waves,,,,,,,,,530010.0,Left-censored,2024-01-01,2024-06-07,0.0,2024-01-01,0.0,Same-day,,,,,,,,
+2024_2025_frozen_5pct_FAR_reproduced,,,,,,,,,,,,,,,,,M2 Point (Frozen 2010-21),0.836,2/4,4.0,310620:+0;355030:-8;520870_24:+8;520870_25:+8,2.21,97.01,91.75
+2024_2025_frozen_5pct_FAR_reproduced,,,,,,,,,,,,,,,,,E3-NB Upper (Visible-U7),1.3117,3/4,5.5,310620:+2;355030:-5;520870_24:+9;520870_25:+11,4.63,98.8,84.38
+2024_2025_frozen_5pct_FAR_reproduced,,,,,,,,,,,,,,,,,NB-GLM Point (Frozen 2010-21),0.8848,2/4,-0.5,310620:-4;355030:-9;520870_24:+3;520870_25:+20,1.73,96.84,93.4
+2024_2025_frozen_5pct_FAR_reproduced,,,,,,,,,,,,,,,,,B1 Point (Nowcast Persist),0.8855,0/4,-6.0,310620:-3;355030:-11;520870_24:-9;520870_25:+0,1.99,96.5,92.47
