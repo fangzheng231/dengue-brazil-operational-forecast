@@ -1,0 +1,16 @@
+Reproduction Audit Log | Finalized: 2026-12-16 14:52:20 | Baseline Commit: 08d9cf1
+Privacy Check: PASS (0 forbidden extensions, 0 PII columns, local paths sanitized)
+--- Audit Artifact SHA-256 Checksums (K19) ---
+analysis_config_manifest.csv                3252 B  ee3bbea2e2c28ebc507e055e6c290ca89807152934059da46f47c180bafff44a
+cohort_flow_reproduced.csv                   325 B  26b92e479c884960325869cef4da2954867152a18313ece4ec9eb57c841398d6
+data_integrity_manifest.csv                 2618 B  42b1475372381b5391d6d27f0922be5e98cc9a33497c0f0a48cbf197645fac72
+data_leakage_audit.md                       3477 B  a3fb4bad2354569d0a07fcc8acb2c8545b2c8d770279da736b45ce25c91afb50
+early_warning_reproduced.csv                1541 B  2271f7b4a2cd36fb7ca83b19a04072feb4c75f8128ab1994543f102376509bfd
+environment_lock.txt                         486 B  ac5f23bb6e1a736ba4365e1faf88d7ee75d0385761d01af68946931f6a735b2f
+interval_forecast_reproduced.csv            2391 B  a675aeec93be266acae4c6a7731779962eb0cc1b8b16b959b170507229e1d7b1
+nb_glm_full_metrics.csv                      799 B  e3eef79775998efce7ecc9468f974fd4cba993e00e77ff8c59d636fab23726c6
+point_forecast_reproduced.csv               3754 B  1cc65fe4f8b2c8f5e505633e6af0f8efba5e94294efb2552cdd18672b673990f
+reproducibility_comparison.csv               602 B  9bbbed7d337e0aaee610ea4c36b3e413600e731ddacf75aec2e650a433b34b71
+reproducibility_report.md                   3518 B  286f6632abb351859163801b9fc430971c37e2cb1f0e17d70475448b89df5b5c
+result_provenance_map.csv                   1950 B  51ff56c250ec9b3c04f17621f6dec33d711b80a22ed1218b9abb1089e150e901
+statistical_tests_reproduced.csv             501 B  e876abc18e929e11d8f52c874a361c5c6b0d63df75d5e4691a639361c6877711

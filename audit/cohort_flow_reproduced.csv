@@ -1,0 +1,6 @@
+step,records,excluded,period_2010_2023,period_2024_2025
+1_eight_city_raw_extract,3608654,0,2188237,1420417
+2_target_muni6_verified,3608654,0,2188237,1420417
+3_confirmed_classi_fin,2967093,641561,1635882,1331211
+4_valid_onset_window,2965415,1678,1635874,1329541
+5_valid_nonnegative_notif_lag,2965270,145,1635729,1329541

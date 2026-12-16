@@ -1,0 +1,10 @@
+metric_id,reported_value,script,source_csv,column_or_filter,manuscript_location
+C04_Raw_Records,"3,608,654",scripts/02_harmonize_and_deduplicate_sinan.py,results/metrics/cohort_flow.csv,step=1_eight_city_raw_extract,Table S29
+C09_Final_Cohort,"2,965,270 (1,635,729 + 1,329,541)",scripts/02_harmonize_and_deduplicate_sinan.py,results/metrics/cohort_flow.csv,step=5_valid_nonnegative_notif_lag,Abstract / Methods / Table S29
+E01-E03_22_23_WAPE,"M0 14.24%, M1 67.72%, M2 24.14%",scripts/step1_nowcasting_m0_m4.py,results/predictions/predictions_2022_2023_notification.csv,pred_M0/M1/M2,Table 2
+F01-F07_24_25_WAPE,"M0 26.09%, M1 81.36%, M2 27.24%, M4 26.79%, B1 24.87%, NB-GLM 24.23%, Refit M2 27.00%",scripts/04_build_2024_2025_external_features.py,results/predictions/predictions_2024_2025_notification.csv,pred_*,Table 1 / Fig 7
+F08-F12_DIGITA_WAPE,"B1 54.09%, NB-GLM 61.62%, M2 67.92%, M4 64.70%, Refit M2 62.69%",scripts/05_evaluate_u7_and_digita.py,results/metrics/native_digita_2024_2025.csv,Micro-WAPE,Tables S35-S40
+G08_22_23_VisibleU7,"M2 All 90.78%, Peak 92.22%, Width 308.0, Winkler 419.3; NB-GLM 91.34%/95.24%/446.6",scripts/05_evaluate_u7_and_digita.py,results/metrics/visible_u7_2022_2023.csv,All_Cov/Peak_Cov/Winkler_95,Table 4 / Table S9
+G10-G15_24_25_VisibleU7,"E3-NB All 89.95%, Peak 87.01%, UpMiss 8.65%, Width 1888.1, Winkler 3058.6; NB-GLM 90.38%/91.88%/3525.9",scripts/05_evaluate_u7_and_digita.py,results/metrics/visible_u7_2024_2025.csv,All_Cov/Peak_Cov/Winkler_95,Table 4 / Tables S25-S28
+B05-B09_24_25_StdU7,"E3-NB Standard U7: All 89.88%, Peak 84.79%, UpMiss 8.77%, Width 1909.8, Winkler 3305.1",scripts/05_evaluate_u7_and_digita.py,results/metrics/ext_val_intervals_2024_2025.csv,Method=E3-NB,Sensitivity vs Visible-U7
+H03-H08_EW_8Waves,"8 waves (4 left-censored, 4 incident); M2 2/4 med 4.0d",scripts/03_merge_outbreak_waves.py,results/metrics/frozen_per_wave_ew_2024_2025.csv,Type / Lead_Days,Table 5 / Table S10

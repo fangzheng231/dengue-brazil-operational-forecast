@@ -1,0 +1,4 @@
+period,model,n_rows,micro_wape_pct,ci95_lo_pct,ci95_hi_pct,macro_wape_pct,mae,bias_pred_minus_obs,peak_wape_thr7d_pct,peak_wape_phase_pct,visible_u7_all_cov_pct,visible_u7_peak_cov_pct,visible_u7_width,visible_u7_winkler95,provenance
+2022-2023_notification,NB-GLM (Frozen 2010-2021),5784,22.3,19.91,24.95,27.2,63.45,1.66,17.35,17.55,91.34,95.24,348.6,446.6,Exact C1 closed-form recovery (max_log_err=2.31e-14) + v11_visible_u7_2022_2023.csv
+2024-2025_notification,NB-GLM (Frozen 2010-2021),5792,24.23,21.9,26.64,30.05,387.42,-165.15,24.09,,90.38,91.88,2936.8,3525.9,v5_5_ext_val_predictions_2024_2025.parquet (pred_NBGLM_lin) + v9_visible_u7_2024_2025.csv
+2024-2025_DT_DIGITA,NB-GLM Native DT_DIGITA (Frozen 2010-2021),5792,61.62,,,,,,60.98,,90.14,92.74,,4724.5,v7_0_native_digita_2024_2025.csv
