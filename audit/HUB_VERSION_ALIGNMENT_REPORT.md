@@ -1,4 +1,4 @@
-# Latest Manuscript vs. Frozen Repository Version Alignment Map
+﻿# Latest Manuscript vs. Frozen Repository Version Alignment Map
 - Hub generated: `2026-12-17 10:29:39`
 - Locked Manuscript: `01_Manuscript_and_Appendix/Dengue_LDH_submission_optimized_manuscript_verified.docx`
 - Locked Appendix:   `01_Manuscript_and_Appendix/Dengue_LDH_submission_optimized_appendix_verified.docx`

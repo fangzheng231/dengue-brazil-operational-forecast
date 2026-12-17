@@ -1,4 +1,4 @@
-# Independent Frozen-Code Execution & All-Figure Array Verification (2026-12-16 22:57:39)
+﻿# Independent Frozen-Code Execution & All-Figure Array Verification (2026-12-16 22:57:39)
 
 - **[PASS]** `Git_Commit_SHA`: HEAD=7ce7729caf5ba57b678dae40e2779c3961f113e7
 - **[PASS]** `Raw_16_Parquet_SHA256`: matched=16/16
@@ -11,6 +11,6 @@
 - **[PASS]** `Figure_3_EarlyWarning_Arrays`: waves=11, E3NB_det=11/11, W10_M2_lead=-9.0d
 - **[PASS]** `Figure_4_SaoPaulo_2024_Arrays`: SP24_peak=52948 cases, max_u7_hi=78759.9, NaN=0
 - **[PASS]** `Figure_S5_&_S8_PI_Arrays`: BSB22_peak=3677 cases, max_u7_hi=5138.3, NaN=0
-- **[PASS]** `Figure_S1_S2_S4_S7_Archived_Metrics`: copied 69 frozen metric CSVs (81 total array files in C:\Users\Adrien\dengue_br_forecast_v2\audit_outputs\Independent_Frozen_Code_And_Figure_Arrays\figure_arrays)
+- **[PASS]** `Figure_S1_S2_S4_S7_Archived_Metrics`: copied 69 frozen metric CSVs (81 total array files in audit/figure_arrays/)
 
 ## Summary: **12/12** independent checks passed.

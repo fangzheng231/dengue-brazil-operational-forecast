@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-title: "Impact of reporting delays on short-term dengue forecasting and outbreak early warning in eight Brazilian cities"
-version: "1.0.0-submission"
-date-released: "2026-12-15"
+title: "Effects of notification and database-entry delays on dengue forecasting and outbreak early warning in Brazil: a retrospective modelling study"
+version: "1.2.1-submission-docs"
+date-released: "2026-12-17"
 license: "MIT"
 repository-code: "https://github.com/fangzheng231/dengue-brazil-operational-forecast"
 authors:

@@ -1,37 +1,31 @@
-﻿## Final Submission Sync (`v1.2-submission-final`)
-- **Analytical Freeze**: Predictions and core metrics are unchanged from `v1.1-submission-audited` (`7ce7729caf5ba57b678dae40e2779c3961f113e7`).
-- **Final Cohort**: 8 Brazilian municipalities (2010–2025), 2,965,270 confirmed records (46,752 city-days; 14 ERA5/ERA5-Land features).
-- **Submission Figures**: `results/figures/Figure_1.png`–`Figure_4.png` and `Figure_S1.png`–`Figure_S8.png` match the final manuscript/appendix byte-for-byte (see `docs/VERSION_ALIGNMENT_MAP.md`).
-- **Independent Audit**: `audit/` adds `INDEPENDENT_VERIFICATION_REPORT.md`, `HUB_VERSION_ALIGNMENT_REPORT.md`, and 81 CSVs in `audit/figure_arrays/`.
-- **Quick Check**: `pytest tests/test_reproducibility_consistency.py`
+# Effects of notification and database-entry delays on dengue forecasting and outbreak early warning in Brazil: a retrospective modelling study
 
----
-# Reporting Delays and Dengue Forecasting in Brazil
+[![Release](https://img.shields.io/badge/Release-v1.2.1--submission--docs-blue.svg)](https://github.com/fangzheng231/dengue-brazil-operational-forecast/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Release](https://img.shields.io/badge/Release-v1.0--submission-green.svg)](https://github.com/fangzheng231/dengue-brazil-operational-forecast/releases)
+Public code, study configurations, aggregated city-day predictions, summary metrics, figure-source arrays, and independent verification reports for the manuscript prepared for submission to *The Lancet Digital Health*.
 
-Analytical code, configurations, city-day predictions, summary metrics, and reproducibility audits for:
-> **Impact of reporting delays on short-term dengue forecasting and outbreak early warning in eight Brazilian cities**
+## Release & Analytical Freeze
+- **Documentation & Submission Alignment (`v1.2.1-submission-docs`)**: Aligns `README.md`, `CITATION.cff`, figure numbering, provenance mapping, and independent verification artifacts with the final manuscript.
+- **Analytical Freeze (`v1.1-submission-audited`, commit `7ce7729caf5ba57b678dae40e2779c3961f113e7`)**: All model predictions (`results/predictions/`), core summary metrics (`results/metrics/`), analytical scripts (`scripts/`), and 14 core audit files remain byte-identical to `v1.1-submission-audited`.
+- **Original Environment (`v1.0-submission`, commit `08d9cf1`)**: Preserved in Git history.
 
-## 1. Environment & Installation (Python 3.10+)
-```bash
-python -m venv .venv
-source .venv/bin/activate  # Windows PowerShell: .venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-```
+## Study Scope & Cohort
+- **Setting**: Eight major Brazilian municipalities (`2010–2025`, `46,752` city-days; 14 ERA5/ERA5-Land meteorological features).
+- **Cohort Flow**: `3,608,654` raw SINAN records across 16 annual extracts → **`2,965,270` confirmed dengue records** (`1,635,729` development `2010–2023`; `1,329,541` temporal validation `2024–2025`; see `results/metrics/cohort_flow.csv`).
+- **Manuscript Deliverables**: **Table 1**, **Figures 1–4**, **Supplementary Tables S1–S44**, and **Supplementary Figures S1–S8**.
 
-## 2. End-to-End Execution Order
-1. **SINAN Acquisition, Harmonization & Confirmed-Case Filtering (2010-2025, no demographic-key deduplication; see `docs/CASE_DEFINITION.md`)**: `scripts/01_download_sinan_2010_2025.py` -> `scripts/02_harmonize_and_deduplicate_sinan.py` (`results/metrics/cohort_flow.csv`, `n = 2,965,270` cases; individual microdata excluded per `data/README.md`).
-2. **Population, ERA5 Weather (`~/.cdsapirc`) & Features**: `scripts/step5_fetch_population.py`, `scripts/step6_fetch_weather_and_merge.py`, `scripts/step6b_fetch_precip_era5.py`, `scripts/step7_build_features_and_phases.py`.
-3. **Forecasting & Spatial Transfer**: `scripts/step8_main_modeling.py`, `scripts/step1_nowcasting_m0_m4.py`, `scripts/step6_e5_e6_realtime_loco.py`.
-4. **2024-2025 External Validation Panel**: `scripts/04_build_2024_2025_external_features.py` -> `results/predictions/predictions_2024_2025_notification.csv` (`n = 5,792` city-days) & `predictions_2024_2025_digitization.csv`.
-5. **Conformal Calibration & Outbreak Early Warning**: `scripts/step1_e3_u7_early_warning.py`, `scripts/03_merge_outbreak_waves.py` (merges inter-wave gaps `< 7` days to produce the primary 8-wave 2024-2025 table; unmerged 9-wave sensitivity is archived in `results/sensitivity/`).
-6. **Reproducibility & Provenance Audit (`audit/`)**: Complete 14-file audit bundle (16 raw-file SHA-256 manifests, independent cohort & metric recomputations, NB-GLM closed-form verification, frozen 5%-FAR early-warning audit, and data-leakage audit `J01-J17`).
-7. **Table/Figure Mapping**: See `docs/TABLE_FIGURE_MAPPING.csv` for exact mapping to Tables 1-5, Figures 1-7, and Supplementary Tables S1-S40 (`S34` = TRIPOD+AI; `S35-S40` = `DT_DIGITA` audits).
+## Repository Structure
+- `scripts/`: Data harmonisation, delay-aware forecasting (`M0–M4`, `B1`, `NB-GLM`), Visible-U7 conformal calibration, outbreak early warning, and figure scripts.
+- `results/figures/`: Byte-exact copies of **`Figure_1.png`–`Figure_4.png`** and **`Figure_S1.png`–`Figure_S8.png`** matching the submitted manuscript and appendix.
+- `results/metrics/` & `results/predictions/`: Frozen municipal summary metrics and aggregated city-day predictions (`2022–2023` development holdout and `2024–2025` temporal validation).
+- `docs/`: `TABLE_FIGURE_MAPPING.csv`, `VERSION_ALIGNMENT_MAP.md`, and final manuscript provenance/protocol mappings.
+- `audit/`: 14 core provenance and leakage audit files (including 16-file SINAN SHA-256 checksums in `audit/data_integrity_manifest.csv`), `INDEPENDENT_VERIFICATION_REPORT.md` (12/12 PASS), `HUB_VERSION_ALIGNMENT_REPORT.md` (6/6 PASS), and 81 CSVs in `audit/figure_arrays/`.
 
-## 3. Automated Data-Driven Verification
-```bash
-python tests/test_reproducibility_consistency.py
-```
+## Quick Reproducibility Check
+Verify archived metrics, Visible-U7 intervals/Winkler scores, `DT_DIGITA` audit, script mapping, and Git privacy checks without downloading raw DATASUS extracts:
 
+    python tests/test_reproducibility_consistency.py
+
+## Data Availability
+Individual-level surveillance records are not redistributed in this repository. Publicly available annual SINAN dengue extracts can be obtained directly from DATASUS via PySUS and verified against `audit/data_integrity_manifest.csv`. ERA5/ERA5-Land meteorological data are obtainable from the Copernicus Climate Data Store.
