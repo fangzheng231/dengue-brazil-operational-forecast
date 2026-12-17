@@ -1,0 +1,19 @@
+Target_FAR(%),Alert_Strategy,Operating_Tau,FAR(%),Sensitivity(%),Precision(%),Missed_Waves,Median_Lead(d),Mean_Lead(d)
+2.0,M0 Point (Ideal Settled),0.965,2.01,91.54,86.22,0/11,0.0,3.4
+5.0,M0 Point (Ideal Settled),0.791,5.01,99.14,73.04,0/11,9.0,8.6
+10.0,M0 Point (Ideal Settled),0.536,10.01,100.0,57.79,0/11,14.0,11.1
+2.0,M1 Point (Naive Deploy),0.381,2.01,66.57,81.98,1/11,3.0,3.2
+5.0,M1 Point (Naive Deploy),0.294,5.01,87.66,70.55,0/11,10.0,7.5
+10.0,M1 Point (Naive Deploy),0.222,10.01,100.0,57.79,0/11,12.0,10.5
+2.0,M3 Point (Bayes Nowcast),1.235,2.01,64.99,81.62,1/11,-2.5,-0.6
+5.0,M3 Point (Bayes Nowcast),0.876,5.01,85.51,70.04,0/11,6.0,5.5
+10.0,M3 Point (Bayes Nowcast),0.598,10.01,96.84,57.01,0/11,12.0,9.1
+2.0,M2 Point (Delay-Aware),1.151,2.01,79.05,84.38,1/11,0.5,2.1
+5.0,M2 Point (Delay-Aware),0.832,5.01,95.7,72.34,0/11,8.0,5.8
+10.0,M2 Point (Delay-Aware),0.563,10.01,99.86,57.76,0/11,13.0,10.4
+2.0,E3 Upper Bound (M2 + U3 35d),1.586,2.01,76.33,83.91,1/11,-6.0,-4.0
+5.0,E3 Upper Bound (M2 + U3 35d),1.208,5.01,94.84,72.16,0/11,5.0,4.3
+10.0,E3 Upper Bound (M2 + U3 35d),0.874,10.01,99.43,57.65,0/11,12.0,8.7
+2.0,E3-NB Upper Bound (M2 + U7 35d),1.785,2.01,77.47,84.11,1/11,2.5,2.9
+5.0,E3-NB Upper Bound (M2 + U7 35d),1.261,5.01,95.98,72.4,0/11,8.0,7.0
+10.0,E3-NB Upper Bound (M2 + U7 35d),0.802,10.01,99.86,57.76,0/11,14.0,11.5

@@ -1,24 +1,15 @@
-item,script,input_data,output_file,protocol_notes
-Table 1,step4_dlnm_and_stats.py,clean_confirmed_events_2010_2025.parquet,results/metrics/table1_baseline.csv,2010-2023 cohort & delay baseline
-Table 2,step1_nowcasting_m0_m4.py,features_v2_nowcast.parquet,results/predictions/predictions_2022_2023_notification.csv,"2022-2023 point accuracy (n=5,784)"
-Table 3,step6_e5_e6_realtime_loco.py,features_v2_nowcast.parquet,results/metrics/e5_e6_realtime_loco_city.csv,Real-time LOCO transfer (E5 vs E6)
-Table 4,upgrade_to_final.py,predictions_2022_2023_notification.csv,results/metrics/visible_u7_2022_2023.csv,95% conformal Visible-U7 vs U3
-Table 5,step1_e3_u7_early_warning.py,predictions_2022_2023_notification.csv,results/metrics/outbreak_early_warning.csv,2022-2023 early warning (11 waves)
-Figure 1,replot_clean_fig1.py,clean_confirmed_events_2010_2025.parquet,results/figures/Figure_1_Epidemiology_Delay.pdf,8-city burden & reporting delay
-Figure 2,step3_plot_framework_fig1.py,configs/study_config.yaml,results/figures/Figure_2_Study_Framework.pdf,Dual-track operational framework
-Figure 3,replot_figs_4_5_6.py,predictions_2022_2023_notification.csv,results/figures/Figure_3_Nowcasting_M0_M4.pdf,2022-2023 point forecast trajectories
-Figure 4,replot_figs_4_5_6.py,e5_e6_realtime_loco_city.csv,results/figures/Figure_4_LOCO_CrossCity.pdf,Cross-city LOCO transfer
-Figure 5,step5_replot_fig6_u7_e3nb.py,predictions_visible_u7_2022_2023.csv,results/figures/Figure_5_Uncertainty_U7.pdf,Visible-U7 95% interval calibration
-Figure 6,plot_early_warning_waves.py,outbreak_early_warning.csv,results/figures/Figure_6_EarlyWarning_Waves.pdf,Outbreak early-warning lead time
-Figure 7,patch_fig7_fig8.py,predictions_2024_2025_notification.csv,results/figures/Figure_7_External_Validation.pdf,2024-2025 external validation
-Tables S1-S4,step01_delay_tail_audit.py,clean_confirmed_events_2010_2025.parquet,results/metrics/delay_tail_overall.csv,35-day maturity & delay-tail audits
-Tables S5-S8,step10_right_truncation_and_sensitivity.py,features_v2_nowcast.parquet,results/metrics/maturity_sensitivity.csv,"Maturity, window & paired bootstrap"
-Table S9,upgrade_to_final.py,predictions_2022_2023_notification.csv,results/metrics/visible_u7_2022_2023.csv,Strict OOS warm-start Visible-U7
-Table S10,03_merge_outbreak_waves.py,unmerged_per_wave_ew_2024_2025_gap0.csv,results/metrics/frozen_per_wave_ew_2024_2025.csv,2024-2025 8-wave early warning (<7d merge)
-Tables S11-S20,audit_and_baselines.py,predictions_2022_2023_notification.csv,results/metrics/realtime_baselines.csv,"Persistence baselines, thresholds & stress tests"
-Tables S21-S24,step2_week2_weather_ablation.py,features_v2_nowcast.parquet,results/metrics/week2_weather_ablation.csv,"Weather ablation, DLNM & SHAP"
-Tables S25-S28,04_build_2024_2025_external_features.py,predictions_2024_2025_notification.csv,results/metrics/ext_val_point_2024_2025.csv,"2024-2025 validation, calibration & city WAPE"
-Table S29,02_harmonize_and_deduplicate_sinan.py,sinan_8cities_2010..2025.parquet,results/metrics/cohort_flow.csv,"2010-2025 SINAN funnel (3,608,654 -> 2,965,270)"
-Tables S30-S33,step01b_annual_boundary_audit.py,clean_confirmed_events_2010_2025.parquet,results/metrics/annual_truncation_sensitivity.csv,Annual file boundary & lab-only sensitivity
-Table S34,step9b_append_tripod_ai_en.py,docs/METHODS_AND_MAPPING.md,docs/METHODS_AND_MAPPING.md,TRIPOD+AI reporting checklist
-Tables S35-S40,upgrade_to_final.py,predictions_2024_2025_digitization.csv,results/metrics/native_digita_2024_2025.csv,DT_DIGITA entry-delay & native refit audits
+﻿manuscript_item,script,output_file,legacy_repo_item
+Table 1,05_evaluate_u7_and_digita.py,results/predictions/predictions_2024_2025_notification.csv,Summary Table
+Figure 1,step3_plot_framework_fig1.py,results/figures/Figure_1.png,Legacy Fig 2 (manual final update)
+Figure 2,replot_figs_4_5_6.py,results/figures/Figure_2.png,Legacy Fig 3
+Figure 3,plot_early_warning_waves.py,results/figures/Figure_3.png,Legacy Fig 6
+Figure 4,05_evaluate_u7_and_digita.py,results/figures/Figure_4.png,Legacy Fig 7
+Figure S1,step11_generate_figures.py,results/figures/Figure_S1.png,Fig S1
+Figure S2,step11_generate_figures.py,results/figures/Figure_S2.png,Fig S2
+Figure S3,step11c_generate_map_figure.py,results/figures/Figure_S3.png,Map Fig
+Figure S4,step2_week2_weather_ablation.py,results/figures/Figure_S4.png,SHAP Fig
+Figure S5,04_build_2024_2025_external_features.py,results/figures/Figure_S5.png,ExtVal Traj (2024 Total fixed)
+Figure S6,replot_clean_fig1.py,results/figures/Figure_S6.png,Legacy Fig 1
+Figure S7,replot_figs_4_5_6.py,results/figures/Figure_S7.png,Legacy Fig 4
+Figure S8,step5_replot_fig6_u7_e3nb.py,results/figures/Figure_S8.png,Legacy Fig 5
+Tables S1-S44,audit_and_baselines.py,audit/INDEPENDENT_VERIFICATION_REPORT.md,Supplementary Tables (S29: 02_harmonize_and_deduplicate_sinan.py)

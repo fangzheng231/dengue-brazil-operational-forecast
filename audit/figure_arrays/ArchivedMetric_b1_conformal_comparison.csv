@@ -1,0 +1,5 @@
+Experiment,All_Cov(%),Ramp_Cov(%),Peak_Cov(%),Mean_Width,Median_Width,Winkler_95
+B1-U3: Nowcast-Adj Persist + Pois (35d),87.64,70.32,82.05,298.53,134.5,666.36
+B1-U7: Nowcast-Adj Persist + NB-MoM (35d),91.58,90.51,97.97,525.66,131.12,623.23
+E3: M2 Delay-Aware + Pois (35d),85.65,62.29,74.1,240.77,104.23,811.18
+E3-NB: M2 Delay-Aware + NB-MoM (35d),90.54,88.81,92.19,342.86,108.18,492.31

@@ -1,0 +1,5 @@
+Model,MAE,Micro-WAPE (95% CI),Peak WAPE,vs M2 WAPE (p_raw),U7 All Cov,U7 Peak Cov,U7 Width,U7 Winkler-95,vs E3-NB Winkler (p_raw)
+M2: Delay-Aware XGBoost (Reference),68.69,24.14% (22.05–26.09),23.20%,Reference,91.11%,89.37%,305.8,439.8,Reference
+B1: Nowcast-Adjusted Persistence,72.09,25.33% (23.19–27.63),21.07%,+1.20 pp (p=0.436),89.97%,95.55%,451.1,571.1,+131.3 (p=0.001)
+NB-GAM: Spline Negative Binomial,63.84,22.43% (20.74–24.00),18.36%,-1.70 pp (p=0.160),91.32%,94.54%,337.5,450.6,+10.8 (p=0.688)
+SARIMAX: Causal Fourier-ARIMAX,118.99,41.81% (39.09–44.32),45.22%,+17.68 pp (p=0.001),81.54%,66.67%,399.6,1202.3,+762.5 (p=0.001)

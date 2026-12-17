@@ -1,0 +1,5 @@
+Model,2022-23_MAE,2022-23_WAPE
+M2 (With Weather),67.71,23.79%
+M2 (No Weather),68.55,24.09%
+M4 (With Weather),69.99,24.59%
+M4 (No Weather),69.31,24.36%

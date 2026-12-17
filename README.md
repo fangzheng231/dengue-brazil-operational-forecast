@@ -1,3 +1,11 @@
+﻿## Final Submission Sync (`v1.2-submission-final`)
+- **Analytical Freeze**: Predictions and core metrics are unchanged from `v1.1-submission-audited` (`7ce7729caf5ba57b678dae40e2779c3961f113e7`).
+- **Final Cohort**: 8 Brazilian municipalities (2010–2025), 2,965,270 confirmed records (46,752 city-days; 14 ERA5/ERA5-Land features).
+- **Submission Figures**: `results/figures/Figure_1.png`–`Figure_4.png` and `Figure_S1.png`–`Figure_S8.png` match the final manuscript/appendix byte-for-byte (see `docs/VERSION_ALIGNMENT_MAP.md`).
+- **Independent Audit**: `audit/` adds `INDEPENDENT_VERIFICATION_REPORT.md`, `HUB_VERSION_ALIGNMENT_REPORT.md`, and 81 CSVs in `audit/figure_arrays/`.
+- **Quick Check**: `pytest tests/test_reproducibility_consistency.py`
+
+---
 # Reporting Delays and Dengue Forecasting in Brazil
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -26,3 +34,4 @@ pip install -r requirements.txt
 ```bash
 python tests/test_reproducibility_consistency.py
 ```
+

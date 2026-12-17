@@ -1,0 +1,7 @@
+Alert_Strategy,Sensitivity(%),Precision(%),FAR(%),AUPRC,Missed_Waves,Median_Lead(d),Mean_Lead(d)
+M0 Point (Ideal Settled),89.08,89.86,1.38,0.97,0/11,0.0,3.1
+M1 Point (Naive Deploy),0.29,33.33,0.08,0.826,9/11,6.0,6.0
+M3 Point (Bayes Nowcast),77.73,73.31,3.87,0.85,0/11,5.0,4.0
+M2 Point (Delay-Aware),90.09,79.27,3.22,0.911,1/11,5.0,5.7
+E3 Upper Bound (M2 + U3 35d),97.56,63.52,7.67,0.886,0/11,10.0,6.8
+E3-NB Upper Bound (M2 + U7 35d),99.14,64.13,7.59,0.918,0/11,12.0,10.0

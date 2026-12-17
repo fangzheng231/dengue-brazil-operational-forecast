@@ -1,0 +1,21 @@
+Contrast,Metric,Diff,95%_CI,p_raw
+E5-NB-Global - E5-Pois,All_Cov (pp),6.66,+4.45 to +8.82,0.001
+E5-NB-Global - E5-Pois,Ramp_Cov (pp),18.49,+11.40 to +26.03,0.001
+E5-NB-Global - E5-Pois,Peak_Cov (pp),24.17,+15.91 to +32.55,0.001
+E5-NB-Global - E5-Pois,Winkler_95,-331.08,-510.42 to -195.37,0.001
+E5-NB-Global - E5-Pois,Median_Width,-13.79,-29.23 to +1.54,0.072
+E5-NB-Local - E5-NB-Global,All_Cov (pp),-1.92,-3.89 to +0.16,0.072
+E5-NB-Local - E5-NB-Global,Ramp_Cov (pp),6.57,-1.90 to +15.87,0.148
+E5-NB-Local - E5-NB-Global,Peak_Cov (pp),4.05,-1.48 to +9.83,0.174
+E5-NB-Local - E5-NB-Global,Winkler_95,94.56,+37.19 to +157.95,0.001
+E5-NB-Local - E5-NB-Global,Median_Width,21.39,+4.36 to +35.47,0.012
+E6-NB - E5-NB-Local,All_Cov (pp),0.17,-1.26 to +1.45,0.878
+E6-NB - E5-NB-Local,Ramp_Cov (pp),6.33,+0.25 to +13.53,0.048
+E6-NB - E5-NB-Local,Peak_Cov (pp),-4.05,-8.46 to -0.68,0.016
+E6-NB - E5-NB-Local,Winkler_95,-51.61,-83.93 to -16.83,0.006
+E6-NB - E5-NB-Local,Median_Width,1.81,-8.39 to +10.55,0.858
+E3-NB - B1-U7,All_Cov (pp),-1.04,-2.87 to +0.86,0.288
+E3-NB - B1-U7,Ramp_Cov (pp),-1.7,-7.55 to +4.34,0.656
+E3-NB - B1-U7,Peak_Cov (pp),-5.79,-9.80 to -2.28,0.002
+E3-NB - B1-U7,Winkler_95,-130.92,-213.17 to -55.42,0.001
+E3-NB - B1-U7,Median_Width,-22.94,-36.64 to -11.61,0.001

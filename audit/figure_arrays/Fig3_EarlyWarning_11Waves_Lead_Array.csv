@@ -1,0 +1,12 @@
+wave_id,onset,city,M1_lead,M2_lead,E3NB_StdU7_lead
+W1,2022-01-01,Goiania,0.0,0.0,0.0
+W2,2022-01-13,Brasilia,12.0,12.0,12.0
+W3,2022-03-28,Sao Paulo,,-2.0,14.0
+W4,2022-04-12,Fortaleza,,4.0,8.0
+W5,2023-02-04,Brasilia,,14.0,14.0
+W6,2023-02-27,Goiania,,14.0,14.0
+W7,2023-03-14,Brasilia,,14.0,14.0
+W8,2023-03-15,Rio de Janeiro,,5.0,13.0
+W9,2023-03-18,Sao Paulo,,5.0,12.0
+W10,2023-11-26,Brasilia,,-9.0,4.0
+W11,2023-12-04,Rio de Janeiro,,,5.0

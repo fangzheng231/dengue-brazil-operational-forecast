@@ -1,0 +1,4 @@
+Model,MAE,Micro_WAPE(%),Macro_WAPE(%),Ramp_WAPE(%),Peak_WAPE(%)
+W0_NoWeather,64.66,22.69,27.16,22.14,20.93
+W1_MultiScale14,67.7,23.76,28.06,24.42,22.12
+W4_DLNM,66.37,23.29,27.57,24.5,21.41
